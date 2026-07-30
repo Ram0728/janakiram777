@@ -1,4 +1,4 @@
-# 🏭 Enterprise Material Requirements Planning (MRP) Engine
+# 🏭 MRP Engine
 
 > A scalable Spring Boot application that automates multi-level Bill of Materials (BOM) processing, raw material planning, inventory validation, and purchase order generation for manufacturing enterprises.
 
